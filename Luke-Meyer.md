@@ -8,4 +8,4 @@ Besides engineering, Luke is also a avid lover of electronic music, magic, video
 
 He looks forward to shadowing this fall. :)
 
-![](https://drive.google.com/open?id=12j6hJ6-a07Eb5xVT26-ElDDAJzxTrw2q)
+![](https://imgur.com/a/0SfXZVx)
